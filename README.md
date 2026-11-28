@@ -1,4 +1,4 @@
-MyFirstDocker
+<img width="551" height="397" alt="зображення" src="https://github.com/user-attachments/assets/45336c43-280d-4b55-8ecc-43e137381940" />MyFirstDocker
 
 Навчальний проєкт із контейнеризації простого веб-сервера на Python за допомогою Docker.
 
@@ -15,10 +15,15 @@ MyFirstDocker
 
 Етапи виконання та приклади команд
 
-1. Підготовка `Dockerfile` та коду застосунку
+1. Підготовка коду застосунку та `Dockerfile`
 Створено HTTP-сервер на стандартній бібліотеці Python (`http.server`), який слухає порт `8080` на всіх інтерфейсах (`0.0.0.0`) та зчитує змінну середовища `APP_NAME`.
-У `Dockerfile` визначено базовий образ `python:3.12-slim`, робочу директорію `/app`, прокинуто порт `8080` (`EXPOSE 8080`) та налаштовано команду запуску `CMD ["python", "main.py"]`.
+У `Dockerfile` визначено базовий образ `python:3.12-slim`, робочу директорію `/app`, порт `8080` (`EXPOSE 8080`) та налаштовано команду запуску `CMD ["python", "main.py"]`.
 
 2. Збірка Docker-образу
 Виконано збірку образу з тегом `my-first-docker` з директорії проєкту:
 docker build -t my-first-docker .
+
+3. Запуск
+Запуск контейнера з параметрами
+docker run -d -p 8080:8080 -e APP_NAME=student-demo my-first-docker
+Запуск через curl http://localhost:8080
