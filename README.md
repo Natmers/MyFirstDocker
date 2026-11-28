@@ -1,5 +1,3 @@
-<img width="551" height="397" alt="зображення" src="https://github.com/user-attachments/assets/45336c43-280d-4b55-8ecc-43e137381940" />MyFirstDocker
-
 Навчальний проєкт із контейнеризації простого веб-сервера на Python за допомогою Docker.
 
 Мета контейнеризації та її переваги
